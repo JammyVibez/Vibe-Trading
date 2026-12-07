@@ -1,0 +1,8 @@
+{
+  "name": "Vibe-Trading",
+  "description": "Hybrid visual and quantitative trading research agent with chart analysis, live market data, backtesting, and paper journal",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
